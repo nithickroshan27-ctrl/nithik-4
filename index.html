@@ -1,21 +1,93 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>DIV and SPAN Example</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Demo</title>
 
-<style>
+    <style>
+        /* Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
 
-/* Write your CSS here */
+        /* Element Selector */
+        body {
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
 
-</style>
+        /* ID Selector */
+        #main-heading {
+            color: darkblue;
+            text-align: center;
+        }
 
+        /* Class Selector */
+        .highlight {
+            background-color: yellow;
+            color: darkred;
+            padding: 10px;
+        }
+
+        /* Grouping Selector */
+        h2, p {
+            color: #333;
+        }
+
+        .container {
+            background-color: white;
+            width: 70%;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .box {
+            border: 2px solid blue;
+            padding: 15px;
+            margin-top: 15px;
+        }
+    </style>
 </head>
 
 <body>
 
+    <div class="container">
 
-/* Design your html page here */
+        <h1 id="main-heading">Basic CSS Selectors</h1>
+
+        <h2>Universal Selector</h2>
+        <p>The universal selector <b>*</b> applies styles to all HTML elements.</p>
+
+        <h2>Element Selector</h2>
+        <p>The element selector styles all elements of a particular type, such as body or p.</p>
+
+        <h2>Class Selector</h2>
+        <p class="highlight">
+            This paragraph uses a class selector. Classes can be applied to multiple elements.
+        </p>
+
+        <h2>ID Selector</h2>
+        <p>
+            The heading at the top uses an ID selector with <b>#main-heading</b>.
+        </p>
+
+        <h2>Grouping Selector</h2>
+        <p>
+            The grouping selector <b>h2, p</b> applies the same style to both h2 and p elements.
+        </p>
+
+        <div class="box">
+            <h3>CSS Selector Demonstration</h3>
+            <p>Different CSS selectors are used throughout this webpage.</p>
+        </div>
+
+    </div>
 
 </body>
 </html>
